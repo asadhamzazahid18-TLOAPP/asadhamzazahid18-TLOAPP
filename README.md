@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=11f0fabLrBD2LV7PDBdS6ZpdDB0nfzCMr" width="100%" />
+  <img src="https://res.cloudinary.com/dindsaslr/image/upload/v1780469551/PO_tty_tznyt3.gif" width="100%" />
 </p>
 
 
