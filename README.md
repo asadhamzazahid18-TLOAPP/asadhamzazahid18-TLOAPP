@@ -1,3 +1,7 @@
+https://capsule-render.vercel.app/api?type=rounded&height=300&color=8ACE00&text=%20Code%20That%20Thinks.%20Models%20That%20Learn.%20Results%20That%20Matter.&descAlign=55&descAlignY=57&fontSize=25&animation=blink
+
+
+
 # 💫 About Me:
 🤖 ML Engineer | 📊 Data Enthusiast | 🚀 AI Builder<br><br>Building intelligent systems with Machine Learning, Deep Learning, NLP, and Computer Vision.<br><br>Currently focused on creating real-world AI solutions and continuously expanding my expertise in modern AI technologies.
 
