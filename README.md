@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=300&color=8ACE00&text=%20Code%20That%20Thinks.%20Models%20That%20Learn.%20Results%20That%20Matter.&descAlign=55&descAlignY=57&fontSize=25&animation=blink" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&height=300&color=0D0014,1A0030,0D0D0D&text=Code%20That%20Thinks.%20Models%20That%20Learn.%20Results%20That%20Matter.&fontSize=25&fontColor=C084FC&animation=blink" />
 </p>
 
 
